@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-   <title>九天创智</title>
+   <h1>九天创智</h1>
 </head>
 <body>
    <h1>亲爱的用户：</h1>
